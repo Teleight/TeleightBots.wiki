@@ -4,7 +4,7 @@ long-polling and webhooks. Each approach has its own advantages and disadvantage
 > [!TIP]
 > TL;DR: If you are new to bot development and/or you need a simple setup, use [long polling](./Creating a Long Polling bot). If you need better performance and scalability, use [webhooks](./Creating bot with Webhooks)
 
-## Long Polling] (Recommended for most use cases)
+## [Long Polling](./CreatingLongPollingBot) (Recommended for most use cases)
 Long-polling is the simplest way to receive updates from Telegram. In this approach, your bot sends a request to the Telegram API and waits for a response. If there are no updates available, the request will hang until a new update is received or a timeout occurs.
 
 It's very easy to set up and use, and is most suitable for small to medium-sized bots that don't require high performance or scalability.
@@ -12,7 +12,7 @@ However, long-polling has higher latency compared to webhooks and may not be sui
 
 ![Longpolling graph](./assets/longpolling-graph.png)
 
-## Webhooks (Advanced)
+## [Webhooks](./CreatingBotWebhooks) (Advanced)
 Webhooks are a more advanced way to receive updates from Telegram.
 In this approach, Telegram sends updates to a URL that you specify, and your bot can process them in real-time.
 
