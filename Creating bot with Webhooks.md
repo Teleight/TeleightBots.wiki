@@ -1,15 +1,13 @@
 # Creating a bot with Webhooks
 Webhooks are a more advanced way to receive updates from Telegram. In this approach, Telegram sends updates to a URL that you specify, and your bot can process them in real-time.
 
-See the [Choosing the right update system](./choosing-update-system) page for more information.
+See the [Choosing the right update system](./Choosing-an-Update-system) page for more information.
 
-::: warning
-Setting up webhooks requires more configuration and infrastructure, such as a server with a public IP address and SSL certificate.
-:::
+> [!WARNING]
+> Setting up webhooks requires more configuration and infrastructure, such as a server with a public IP address and SSL certificate.
 
-::: tip
-Telegram will only send request on port 443, 83, 8080, and 8443. Make sure your server is listening on one of these ports.
-:::
+> [!IMPORTANT]
+> Telegram will only send request on port 443, 83, 8080, and 8443. Make sure your server is listening on one of these ports.
 
 ## Overview
 In order to create a bot using webhooks, you need to register the bot using the `registerWebhook` method of the `BotManager` class. There are two ways to set up webhooks:
@@ -39,18 +37,17 @@ TeleightBots.getBotManager().registerWebhook(botToken, botUsername, webhookBotSe
 });
 ```
 
-::: warning
-The internal web server supports TLS 1.2 and 1.3.
-
-The supported ciphers are:
-- TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
-- TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
-- TLS_AES_256_GCM_SHA384
-
-The supported key stores are: PKCS12 and JKS.
-
-Any other configuration will not work.
-:::
+> [!CAUTION]
+> The internal web server supports TLS 1.2 and 1.3.
+>
+> The supported ciphers are:
+> - TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
+> - TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+> - TLS_AES_256_GCM_SHA384
+>
+> The supported key stores are: PKCS12 and JKS.
+>
+> Any other configuration will not work.
 
 
 ## Creating a custom web server
@@ -134,4 +131,4 @@ final WebhookBotSettings webhookBotSettings = WebhookBotSettings.of("https://you
 ```
 4. Start your bot. If you did everything correctly, you should see the following outputs in the ngrok console once your bot receives an update:
 ![Ngrok Responding to webhook request](./assets/ngrok-webhook-request.png)
-You can also use the [getWebhookInfo](./playground/#get-/getWebhookInfo) method of the Telegram Bot API to check if the webhook is set up correctly.
+You can also use the `getWebhookInfo` method of the Telegram Bot API to check if the webhook is set up correctly.
