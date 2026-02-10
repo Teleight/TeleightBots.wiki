@@ -1,3 +1,4 @@
+# Scheduling tasks
 If you want to schedule tasks to be executed withing another thread, you can use the `Scheduler` interface.
 The `Scheduler` interface provides a way to create and submit tasks to be executed without resorting to manual thread management.
 

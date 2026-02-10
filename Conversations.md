@@ -1,3 +1,5 @@
+# Conversation API
+
 A conversation represents a structured interaction between a bot and a user.
 It typically follows a sequence of exchanges (messages) where the bot prompts the user for input, processes the response, and decides on the next step.
 

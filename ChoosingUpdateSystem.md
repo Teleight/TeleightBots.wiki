@@ -1,3 +1,4 @@
+# Choosing an update system
 When creating a bot with TeleightBots, you can choose between two different approaches to receive updates from Telegram:
 long-polling and webhooks. Each approach has its own advantages and disadvantages, and the best choice depends on your specific use case.
 

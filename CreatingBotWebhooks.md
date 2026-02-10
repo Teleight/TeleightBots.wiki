@@ -1,6 +1,8 @@
+# Creating a Webhook bot
+
 Webhooks are a more advanced way to receive updates from Telegram. In this approach, Telegram sends updates to a URL that you specify, and your bot can process them in real-time.
 
-See the [Choosing the right update system](./Choosing-an-Update-system) page for more information.
+See the [Choosing the right update system](./ChoosingUpdateSystem) page for more information.
 
 > [!WARNING]
 > Setting up webhooks requires more configuration and infrastructure, such as a server with a public IP address and SSL certificate.

@@ -1,3 +1,4 @@
+# Logging
 Teleight uses the SLF4J logging facade to provide logging capabilities. This allows you to use any SLF4J-compatible logging framework, such as Logback, Log4j, or similar.
 
 By default, Teleight uses the `slf4j-simple` logger implementation. This implementation is very basic and is suitable for most use cases. However, you can easily configure Teleight to use a different logging framework by adding the appropriate dependencies to your project.

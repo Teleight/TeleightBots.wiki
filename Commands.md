@@ -1,3 +1,5 @@
+# Commands
+
 The Command System in TeleightBots provides a flexible way to handle user inputs through predefined commands. This system allows you to define commands with multiple syntaxes, each accepting different arguments and conditions.
 
 > [!NOTE]

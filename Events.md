@@ -1,3 +1,5 @@
+# Events
+
 The event system in TeleightBots allows you to handle various events that occur during the bot's lifecycle. The event system is designed to be flexible and easy to use, enabling you to create custom event listeners for your specific needs.
 
 > [!TIP]
