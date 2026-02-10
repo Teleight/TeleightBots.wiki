@@ -12,8 +12,6 @@ However, long-polling has higher latency compared to webhooks and may not be sui
 
 ![Longpolling graph](./assets/longpolling-graph.png)
 
-**See** [How to create a long polling bot](./Creating a Long Polling bot)
-
 ## Webhooks (Advanced)
 Webhooks are a more advanced way to receive updates from Telegram.
 In this approach, Telegram sends updates to a URL that you specify, and your bot can process them in real-time.
