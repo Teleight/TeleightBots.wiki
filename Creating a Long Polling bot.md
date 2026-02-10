@@ -1,4 +1,3 @@
-# Creating a bot with Long Polling
 Long-polling is the simplest way to receive updates from Telegram. With this approach, your bot sends a request to the Telegram API and waits for a response. If there are no updates available, the request will hang until a new update is received or a timeout occurs.
 
 See the [Choosing the right update system](./Choosing-an-Update-system) page for more information.
